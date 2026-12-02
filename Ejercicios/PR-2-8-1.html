@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{box-sizing: border-box;}
+        body{          
+            background: #808080;
+            width: 100vw;height: 100vh;
+            display: flex;
+            justify-content: center;
+        }
+        .container{
+            width: 100%;height: 100%;
+            display: flex;
+            flex-flow: column;
+            min-width: 650px;
+            gap:8px;
+        }
+        header{
+            flex: 1.5;
+            background:#acfb94 ;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+           padding: 0px 10px;
+ 
+            & img{
+                display: block;max-width: 100%;
+                width: 150px;height: 150px;
+                object-fit: cover;
+                border-radius: 6px;
+            }
+            & input{width: 175px;height: 48px;}
+            & .caja{
+                 width: 150px;height: 150px;
+                background: #5db8b7;
+                 border-radius: 6px;
+            }
+        }
+        main{
+            flex:7.5;
+            background:#aca2ef ;
+            display: flex;
+            gap: 8px;
+            & nav{
+                flex: 2;
+                background:#ee7f52 ;              
+               
+            }
+            article{
+                flex: 6;
+                background:#ca1340 ;
+                display: flex;
+                justify-content: space-between;
+                & div{
+                    width: 64px;
+                    height: 64px;
+                    border-radius: 50%;
+                    background: black;
+                }
+                & div:nth-child(2){
+                    align-self: center;
+                }
+                & div:nth-child(3){
+                    align-self: flex-end;
+                }
+            }
+            aside{
+                flex: 2;
+               background:#f6d700 ;
+            }
+ 
+        }
+        footer{
+            flex: 1;
+            background:#d5a0de ;}
+ 
+    </style>
+</head>
+<body>
+    <div class="container">  
+        <header>
+            <img src="https://picsum.photos/id/200/100/100" alt="">
+            <input type="search" name="" id="" placeholder="Search">
+            <img src="https://picsum.photos/id/201/100/100" alt="">
+            <div class="caja">header</div>
+        </header>
+        <main>
+            <nav>nav</nav>
+            <article>
+                <div></div>
+                <div></div>
+                <div></div>
+            </article>
+            <aside>aside</aside>
+        </main>
+        <footer>footer</footer>
+    </div>    
+</body>
+</html>
